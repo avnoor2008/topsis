@@ -39,10 +39,6 @@
 
 ---
 
-## 4. Screenshot
-<img width="675" height="684" alt="Screenshot 2026-02-04 230721" src="https://github.com/user-attachments/assets/cb93777f-1877-4718-9f6e-7bc6de688007" />
-
----
 
 ## 5. Author
 
